@@ -7,4 +7,4 @@
     *   [Building a Bot](#building_bot)
 
 Welcome to the LeoPlatform Nodejs SDK wiki!
-This wiki is now under active development. Check back with us soon for updates.
+This documentation is now under active development. Check back with us soon for updates.
